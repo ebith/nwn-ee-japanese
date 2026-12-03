@@ -22,7 +22,7 @@
 ## 本編及びDLCを快適に遊ぶためのメモ
 - ビルドに迷ったら [Lilura1: BEST BUILDS Neverwinter Nights NWN, Class Solo Beginner](https://lilura1.blogspot.com/2021/01/Neverwinter-Nights-NWN-Best-Build-Class-Solo-Beginner.html)
 - 仲間の操作や高速バフで便利に遊ぶなら  [Philos' Enhancing Player System (PEPS) | The Neverwinter Vault](https://neverwintervault.org/project/nwnee/script/philos-enhancing-player-system-peps)
-  - 仲間を複数連れ歩けるようになる機能と1章エピローグ突入時の処理が衝突して変になるので、突入前に連れていきたい仲間以外から貰った契約アイテムを全て捨てておく必要がある
+  - 仲間を複数連れ歩けるようになる機能と本編1章エピローグ突入時の処理が衝突して変になるので、突入前に連れていきたい仲間以外から貰った契約アイテムを全て捨てておく必要がある
   - HotU 2章のクエスト魔族の採氷場で労働インプのレイジーに話しかけても反応が無くなる。一時的に`Documents\Neverwinter Nights\override\nw_c2_default4.ncs`をリネームして再起動することで突破できる
 - 鍵開けや罠解除の待ち時間を短くするにはDocuments\Neverwinter Nights\developmentにこの[ruleset.2da](https://gist.github.com/ebith/2dfeffc943e94bb174ef0e1cc344fdfe)を入れる
 - セーブデータを編集したかったら [yabisiktir/nwn-save-editor](https://github.com/yabisiktir/nwn-save-editor)
